@@ -12,8 +12,14 @@ I teach Computer Engineering at **ISTEC Porto**, where I coordinate the Software
 | Project | What to explore |
 | --- | --- |
 | [CA Explorer 1D](https://github.com/marioamorim85/ca-explorer-1d) | Explore Wolfram’s 256 elementary cellular automata rules. Try rules 30 and 90 with the same initial conditions and compare the patterns. Built with React and TypeScript for a doctoral course in network science. |
-| [JoTecA 2025](https://github.com/marioamorim85/joteca2025) | I contributed to the website for ISTEC Porto’s technology conference. This repository covers the event website. |
+| [JoTecA 2025](https://github.com/marioamorim85/joteca2025) | I contributed to the website for ISTEC Porto’s technology conference. Explore the bilingual web interface and the client side of the event assistant. |
 | [Object-oriented Java](https://github.com/marioamorim85/POO_Java_CESAE) | Exercises and small projects for the object-oriented programming module at CESAE Digital. Materials in Portuguese. |
+
+## Compare two implementations
+
+How do you represent a book with several authors in an API? Follow the catalogue query in [StoryTail for Laravel](https://github.com/marioamorim85/storytail-public) and compare it with the projection into data transfer objects in [StoryTail for ASP.NET Core](https://github.com/marioamorim85/storytailblazor). Both repositories explore the same domain from different frameworks.
+
+For a business rules example, see [PorPerto](https://github.com/marioamorim85/PorPerto) and its handling of duplicate applications for community requests.
 
 ## Engineering questions I work on
 
@@ -30,7 +36,7 @@ Sou engenheiro informático e doutorando em Informática na Universidade Lusófo
 
 Sou professor na Licenciatura em Engenharia Informática do ISTEC Porto, onde coordeno os CTeSP em Desenvolvimento de Software e em Desenvolvimento para Dispositivos Móveis. Sou também docente no ISLA Gaia e formador no CESAE Digital.
 
-Neste perfil encontras um simulador de autómatos celulares, o site da JoTecA 2025 e exercícios de programação orientada a objetos em Java. Interessa-me colaborar em projetos de investigação aplicada, avaliação de sistemas de IA e formação técnica.
+Neste perfil encontras um simulador de autómatos celulares, o site da JoTecA 2025 e exercícios de programação orientada a objetos em Java. No StoryTail, podes comparar a consulta de um catálogo em Laravel e ASP.NET Core. No PorPerto, podes estudar como se evita uma candidatura duplicada. Interessa-me colaborar em projetos de investigação aplicada, avaliação de sistemas de IA e formação técnica.
 
 </details>
 
